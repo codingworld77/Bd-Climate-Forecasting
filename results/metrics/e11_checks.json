@@ -1,0 +1,37 @@
+[
+  {
+    "name": "interval ordering lower <= mean <= upper",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "all stations forecast for both targets",
+    "passed": true,
+    "detail": "{'rh': 22, 'tmean': 22}"
+  },
+  {
+    "name": "interval width grows with horizon",
+    "passed": true,
+    "detail": "mean correlation 0.83"
+  },
+  {
+    "name": "rh: forecast annual cycle matches observed climatology (r > 0.9)",
+    "passed": true,
+    "detail": "r=0.987"
+  },
+  {
+    "name": "tmean: forecast annual cycle matches observed climatology (r > 0.9)",
+    "passed": true,
+    "detail": "r=1.000"
+  },
+  {
+    "name": "rh: 2026-27 forecast inside recent observed range",
+    "passed": true,
+    "detail": "forecast [57.5,92.0] vs observed [54.6,94.3]"
+  },
+  {
+    "name": "tmean: 2026-27 forecast inside recent observed range",
+    "passed": true,
+    "detail": "forecast [17.3,30.9] vs observed [15.4,32.1]"
+  }
+]

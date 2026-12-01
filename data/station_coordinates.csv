@@ -1,0 +1,44 @@
+station,station_id,latitude,longitude,emergent,source
+Syedpur (41858),41858,25.7500,88.9200,false,WMO 41858
+Ambagan (41977),41977,22.3500,91.8200,false,WMO 41977 Chittagong (Ambagan)
+Barisal (11704),11704,22.7500,90.3700,false,WMO 41950
+Bhola (11706),11706,22.6800,90.6500,false,WMO 41951
+Bogra (10408),10408,24.8500,89.3700,false,WMO 41883
+Chandpur (11316),11316,23.2700,90.7000,false,WMO 41941
+Chittagong(Air-port) (11921),11921,22.2700,91.8200,false,WMO 41978 Patenga
+Chuadanga (41926),41926,23.6500,88.8200,false,WMO 41926
+Comilla (11313),11313,23.4300,91.1800,false,WMO 41933
+Cox's Bazar (11927),11927,21.4300,91.9300,false,WMO 41992
+Dhaka (11111),11111,23.7700,90.3800,false,WMO 41923
+Dinajpur (10120),10120,25.6500,88.6800,false,WMO 41863
+Faridpur (11505),11505,23.6000,89.8500,false,WMO 41929
+Feni (11805),11805,23.0300,91.4200,false,WMO 41943
+Hatiya (11814),11814,22.4400,91.1000,false,approximate coastal location
+Ishurdi (10910),10910,24.1300,89.0700,false,WMO 41907
+Jessore (11407),11407,23.1800,89.1700,false,WMO 41936
+Khepupara (12110),12110,21.9800,90.2300,false,WMO 41984
+Khulna (11604),11604,22.7800,89.5300,false,WMO 41947
+Kutubdia (11925),11925,21.8200,91.8500,false,WMO 41989
+M. Court (11809),11809,22.8700,91.1000,false,WMO 41953 Maijdi Court
+Madaripur (11513),11513,23.1700,90.1800,false,WMO 41939
+Mongla (41958),41958,22.6000,89.5000,false,WMO 41958
+Mymensingh (10609),10609,24.7200,90.4300,false,WMO 41886
+Patuakhali (12103),12103,22.3300,90.3300,false,WMO 41960
+Rajshahi (10320),10320,24.3700,88.7000,false,WMO 41895
+Rangamati (12007),12007,22.5300,92.2000,false,WMO 41966
+Rangpur (10208),10208,25.7300,89.2300,false,WMO 41859
+Sandwip (11916),11916,22.5000,91.4500,false,approximate island location
+Satkhira (11610),11610,22.7200,89.0800,false,WMO 41946
+Sitakunda (11912),11912,22.5800,91.7000,false,WMO 41965
+Srimongal (10724),10724,24.3000,91.7300,false,WMO 41918
+Sylhet (10705),10705,24.9000,91.8800,false,WMO 41891
+Tangail (41909),41909,24.2500,89.9300,false,WMO 41909
+Teknaf (11929),11929,20.8700,92.3000,false,WMO 41998
+41850,41850,25.8000,89.0000,true,approximate; near Rangpur region
+41851,41851,25.6500,88.7000,true,approximate; near Dinajpur region
+41856,41856,24.8500,91.8000,true,approximate; near Sylhet region
+41881,41881,22.3000,91.8000,true,approximate; near Chittagong region
+41888,41888,23.4500,91.1500,true,approximate; near Comilla region
+41897,41897,24.4000,88.5500,true,approximate; near Rajshahi region
+41927,41927,22.6800,90.3500,true,approximate; near Barisal region
+41938,41938,21.4200,91.9500,true,approximate; near Cox's Bazar region

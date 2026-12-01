@@ -1,0 +1,32 @@
+[
+  {
+    "name": "rh: SHAP values are additive to the prediction",
+    "passed": true,
+    "detail": "max residual 1.45e-04"
+  },
+  {
+    "name": "tmean: SHAP values are additive to the prediction",
+    "passed": true,
+    "detail": "max residual 3.43e-05"
+  },
+  {
+    "name": "rh: own history is the dominant base variable",
+    "passed": true,
+    "detail": "top=rh"
+  },
+  {
+    "name": "rh: calendar explains less than 40% of attribution",
+    "passed": true,
+    "detail": "18.2%"
+  },
+  {
+    "name": "tmean: calendar explains more than 40% (climatological behaviour)",
+    "passed": true,
+    "detail": "56.1%"
+  },
+  {
+    "name": "tmean: attribution is concentrated in calendar + own history",
+    "passed": true,
+    "detail": "top2=['month_cos', 'tmean'] share=61.7%"
+  }
+]

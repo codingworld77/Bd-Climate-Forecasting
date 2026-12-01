@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Monthly humidity and temperature forecasting for Bangladesh"
+abstract: >-
+  Benchmarking of statistical, machine-learning and deep-learning models for
+  one-step-ahead forecasts of relative humidity and air temperature at 22
+  Bangladesh Meteorological Department stations, 1981-2025.
+type: software
+license: MIT
+version: 0.1.0
+authors:
+  - family-names: "Sarker"
+    given-names: "Md. Shahan"
+  - family-names: "Sarker"
+    given-names: "Md. Al-amin"
+  - family-names: "Razzak"
+    given-names: "Md. Abdur"
+  - family-names: "Khan"
+    given-names: "Md. Ziaur Rahman"
+repository-code: "https://github.com/USERNAME/bd-climate-forecasting"
+keywords:
+  - relative humidity
+  - air temperature
+  - SARIMA
+  - CNN-LSTM
+  - Bangladesh
+  - forecasting

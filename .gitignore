@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Data (not redistributable)
+data/data_monlty_bd_climate_data/
+data/interim/
+data/processed/
+
+# Generated artefacts
+results/predictions/
+*.docx
+*.log
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

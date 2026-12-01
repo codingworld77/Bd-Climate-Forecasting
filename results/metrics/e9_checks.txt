@@ -1,0 +1,5 @@
+PASS	all focus models present	['climatology', 'cnn_lstm', 'sarima', 'xgboost']
+PASS	rh: extremes are harder than the middle	top5=2.82 middle=2.52
+PASS	tmean: extremes are harder than the middle	top5=1.13 middle=0.68
+PASS	rh: sarima is best or second best in every season	seasons: ['dry', 'monsoon', 'other', 'pre_monsoon']
+PASS	tmean: sarima is best or second best in every season	seasons: ['dry', 'monsoon', 'other', 'pre_monsoon']

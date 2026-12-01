@@ -1,0 +1,27 @@
+[
+  {
+    "name": "gbm self-test",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "rh: finite predictions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "rh: xgboost competitive with ridge (4/6 splits won)",
+    "passed": true,
+    "detail": "median xgb=3.029 ridge=3.017"
+  },
+  {
+    "name": "tmean: finite predictions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "tmean: xgboost competitive with ridge (5/6 splits won)",
+    "passed": true,
+    "detail": "median xgb=0.812 ridge=0.886"
+  }
+]

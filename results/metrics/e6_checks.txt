@@ -1,0 +1,3 @@
+PASS	y_true identical across sources	max spread 3.66e-06
+PASS	all models scored on identical rows	{'rh': 6556, 'tmean': 6556}
+PASS	Friedman separates models on at least half the splits	12/12 splits

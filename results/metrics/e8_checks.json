@@ -1,0 +1,42 @@
+[
+  {
+    "name": "rh: four models per fold",
+    "passed": true,
+    "detail": "['clim_local', 'clim_national', 'cnn_lstm_pooled', 'sarima_local']"
+  },
+  {
+    "name": "rh: no missing predictions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "tmean: four models per fold",
+    "passed": true,
+    "detail": "['clim_local', 'clim_national', 'cnn_lstm_pooled', 'sarima_local']"
+  },
+  {
+    "name": "tmean: no missing predictions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "rh: local climatology beats national climatology",
+    "passed": true,
+    "detail": "median gain 0.80"
+  },
+  {
+    "name": "rh: pooled CNN-LSTM beats national climatology on most folds (4/5)",
+    "passed": true,
+    "detail": "median gain 0.71"
+  },
+  {
+    "name": "tmean: local climatology beats national climatology",
+    "passed": true,
+    "detail": "median gain 0.20"
+  },
+  {
+    "name": "tmean: pooled CNN-LSTM beats national climatology on most folds (5/5)",
+    "passed": true,
+    "detail": "median gain 0.21"
+  }
+]

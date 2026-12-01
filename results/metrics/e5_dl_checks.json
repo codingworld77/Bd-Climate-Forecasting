@@ -1,0 +1,612 @@
+[
+  {
+    "name": "predictions are finite",
+    "passed": true,
+    "detail": "0 non-finite"
+  },
+  {
+    "name": "every test row predicted once",
+    "passed": true,
+    "detail": "120 run(s)"
+  },
+  {
+    "name": "holdout_2016_2025/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "3.42 vs 6.40"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.45 vs 6.40"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "3.34 vs 6.40"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.51 vs 6.40"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "3.32 vs 6.40"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.90 vs 3.82"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.98 vs 3.82"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.90 vs 3.82"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.88 vs 3.82"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.91 vs 3.82"
+  },
+  {
+    "name": "wf1_2011_2013/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "2.97 vs 6.86"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.21 vs 6.86"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "2.99 vs 6.86"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.01 vs 6.86"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "2.98 vs 6.86"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.79 vs 3.98"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.83 vs 3.98"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.79 vs 3.98"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.81 vs 3.98"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.78 vs 3.98"
+  },
+  {
+    "name": "wf2_2014_2016/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "2.99 vs 6.37"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.20 vs 6.37"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "3.15 vs 6.37"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.15 vs 6.37"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "3.08 vs 6.37"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.79 vs 3.79"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.79 vs 3.79"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.83 vs 3.79"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.78 vs 3.79"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.75 vs 3.79"
+  },
+  {
+    "name": "wf3_2017_2019/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "3.09 vs 5.69"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.13 vs 5.69"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "3.11 vs 5.69"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.14 vs 5.69"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "3.10 vs 5.69"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.93 vs 3.88"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.96 vs 3.88"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.96 vs 3.88"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.92 vs 3.88"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.98 vs 3.88"
+  },
+  {
+    "name": "wf4_2020_2022/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "3.72 vs 6.74"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.63 vs 6.74"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "3.57 vs 6.74"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.55 vs 6.74"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "3.62 vs 6.74"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.87 vs 3.90"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.86 vs 3.90"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.84 vs 3.90"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.83 vs 3.90"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.86 vs 3.90"
+  },
+  {
+    "name": "wf5_2023_2025/rh/lstm beats a constant",
+    "passed": true,
+    "detail": "3.26 vs 6.96"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn beats a constant",
+    "passed": true,
+    "detail": "3.61 vs 6.96"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "3.20 vs 6.96"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "3.25 vs 6.96"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "3.17 vs 6.96"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/lstm beats a constant",
+    "passed": true,
+    "detail": "0.91 vs 3.73"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn beats a constant",
+    "passed": true,
+    "detail": "0.99 vs 3.73"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm beats a constant",
+    "passed": true,
+    "detail": "0.87 vs 3.73"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm_attn beats a constant",
+    "passed": true,
+    "detail": "0.92 vs 3.73"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm_emb beats a constant",
+    "passed": true,
+    "detail": "0.83 vs 3.73"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.023 rmse=3.45"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.014 rmse=0.98"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.096 rmse=3.34"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.016 rmse=0.90"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.082 rmse=3.51"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.000 rmse=0.88"
+  },
+  {
+    "name": "holdout_2016_2025/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.027 rmse=3.32"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.008 rmse=0.91"
+  },
+  {
+    "name": "holdout_2016_2025/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.012 rmse=3.42"
+  },
+  {
+    "name": "holdout_2016_2025/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.009 rmse=0.90"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.006 rmse=3.21"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.007 rmse=0.83"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.054 rmse=2.99"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.004 rmse=0.79"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.098 rmse=3.01"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.016 rmse=0.81"
+  },
+  {
+    "name": "wf1_2011_2013/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.039 rmse=2.98"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.002 rmse=0.78"
+  },
+  {
+    "name": "wf1_2011_2013/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.022 rmse=2.97"
+  },
+  {
+    "name": "wf1_2011_2013/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.012 rmse=0.79"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.039 rmse=3.20"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.025 rmse=0.79"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.044 rmse=3.15"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.030 rmse=0.83"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.026 rmse=3.15"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.006 rmse=0.78"
+  },
+  {
+    "name": "wf2_2014_2016/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.082 rmse=3.08"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.006 rmse=0.75"
+  },
+  {
+    "name": "wf2_2014_2016/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.005 rmse=2.99"
+  },
+  {
+    "name": "wf2_2014_2016/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.001 rmse=0.79"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.028 rmse=3.13"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.020 rmse=0.96"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.062 rmse=3.11"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.044 rmse=0.96"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.112 rmse=3.14"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.019 rmse=0.92"
+  },
+  {
+    "name": "wf3_2017_2019/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.023 rmse=3.10"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.020 rmse=0.98"
+  },
+  {
+    "name": "wf3_2017_2019/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.120 rmse=3.09"
+  },
+  {
+    "name": "wf3_2017_2019/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.028 rmse=0.93"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.031 rmse=3.63"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.019 rmse=0.86"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.057 rmse=3.57"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.002 rmse=0.84"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.082 rmse=3.55"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.018 rmse=0.83"
+  },
+  {
+    "name": "wf4_2020_2022/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.055 rmse=3.62"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.011 rmse=0.86"
+  },
+  {
+    "name": "wf4_2020_2022/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.143 rmse=3.72"
+  },
+  {
+    "name": "wf4_2020_2022/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.031 rmse=0.87"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.040 rmse=3.61"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.000 rmse=0.99"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.066 rmse=3.20"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.004 rmse=0.87"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.024 rmse=3.25"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm_attn seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.034 rmse=0.92"
+  },
+  {
+    "name": "wf5_2023_2025/rh/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.068 rmse=3.17"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/cnn_lstm_emb seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.016 rmse=0.83"
+  },
+  {
+    "name": "wf5_2023_2025/rh/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.020 rmse=3.26"
+  },
+  {
+    "name": "wf5_2023_2025/tmean/lstm seed spread < 10% of RMSE",
+    "passed": true,
+    "detail": "sd=0.001 rmse=0.91"
+  }
+]

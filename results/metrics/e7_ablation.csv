@@ -1,0 +1,9 @@
+target,ablation,n_channels,rmse
+rh,full,11,3.4191040464569196
+rh,no_spi,9,3.3907614538533393
+rh,no_cloud_wind,9,3.140643795934451
+rh,target_history_only,5,2.9970562012542765
+tmean,full,11,0.8878831348219242
+tmean,no_spi,9,0.9032358912988676
+tmean,no_cloud_wind,9,0.8824258850480043
+tmean,target_history_only,5,0.8407374391003346
