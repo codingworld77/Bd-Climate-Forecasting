@@ -110,5 +110,24 @@ def main() -> int:
     return 0 if not FAILS else 1
 
 
+def main_all() -> int:
+    """Run the legacy manuscript claims, then the M1 inference checks."""
+    rc = main()
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "e27_verify_m1", Path(__file__).with_name("e27_verify_m1.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    print("\n--- M1 inference checks ---")
+    checks = mod.run_checks()
+    fails = 0
+    for name, ok, detail in checks:
+        fails += (not ok)
+        if not ok:
+            print(f"FAIL  {name}  {detail}")
+    print(f"M1 checks: {len(checks) - fails}/{len(checks)} passed")
+    return 0 if (rc == 0 and fails == 0) else 1
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main_all())

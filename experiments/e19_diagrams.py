@@ -190,7 +190,7 @@ def fig_architecture() -> None:
 
 
 def main() -> int:
-    for fn in (fig_framework, fig_protocol, fig_architecture):
+    for fn in (fig_framework, fig_protocol):
         fn()
     return 0
 

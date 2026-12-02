@@ -122,7 +122,7 @@ def main() -> int:
                     "n_folds": len(deltas),
                 })
     sig = pd.DataFrame(sig_rows)
-    sig.to_csv(RESULTS / "metrics" / "e6_pairwise_significance.csv", index=False)
+    sig.to_csv(RESULTS / "metrics" / "e6_pooled_dm_legacy.csv", index=False)
     print("\n" + sig.round(4).to_string(index=False))
 
     # ---------------- station-level Friedman / Wilcoxon --------------------
@@ -166,6 +166,19 @@ def main() -> int:
                               "significantly_worse_than_best": bool(fr.pvalue < 0.05)})
     station_stats = pd.DataFrame(stat_rows)
     station_stats.to_csv(RESULTS / "metrics" / "e6_station_tests.csv", index=False)
+
+    # --- official M1 inference: station-wise DM (Holm) + clustered bootstrap -------
+    from bdclimate.inference import run_all as run_m1
+
+    m1_summary, m1_stations, m1_boot = run_m1(ROOT)
+    m1_summary.to_csv(RESULTS / "metrics" / "e6_stationwise_dm.csv", index=False)
+    m1_stations.to_csv(RESULTS / "metrics" / "e6_stationwise_tests.csv", index=False)
+    m1_boot.to_csv(RESULTS / "metrics" / "e6_clustered_bootstrap.csv", index=False)
+    checks.append(("M1 station-wise rows == 24", len(m1_summary) == 24, f"n={len(m1_summary)}"))
+    checks.append(("M1 bootstrap rows == 24", len(m1_boot) == 24, f"n={len(m1_boot)}"))
+    checks.append(("M1 stations per contrast == 22",
+                   bool((m1_summary.n_stations == 22).all()), "22 each"))
+    print(f" M1 station-wise: {len(m1_summary)} rows | bootstrap: {len(m1_boot)} rows")
 
     fried = station_stats[station_stats.model == "__friedman__"]
     # Many of these models are genuinely close, so failing to separate them is a

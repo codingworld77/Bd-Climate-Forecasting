@@ -49,6 +49,7 @@ ORDER = ["Reference", "Statistical", "ML", "Deep"]
 
 
 def md(df: pd.DataFrame, floatfmt: str = "{:.3f}") -> str:
+    df = df.astype(object)
     cols = list(df.columns)
     lines = ["| " + " | ".join(cols) + " |", "|" + "|".join(["---"] * len(cols)) + "|"]
     for _, r in df.iterrows():
@@ -98,22 +99,49 @@ def main() -> int:
     t4["split"] = pd.Categorical(t4["split"], ["holdout_2016_2025", "wf1_2011_2013", "wf2_2014_2016",
                                                "wf3_2017_2019", "wf4_2020_2022", "wf5_2023_2025"], ordered=True)
     t4 = t4.sort_values(["target", "split"])
-    t4["split"] = t4["split"].map({
+    t4["split"] = t4["split"].astype(str).map({
         "holdout_2016_2025": "Holdout 2016-25", "wf1_2011_2013": "WF1 2011-13",
         "wf2_2014_2016": "WF2 2014-16", "wf3_2017_2019": "WF3 2017-19",
         "wf4_2020_2022": "WF4 2020-22", "wf5_2023_2025": "WF5 2023-25",
-    }).fillna(t4["split"])
+    })
     sections.append("### Table 4. Per-fold RMSE\n\n" + md(t4))
 
-    # ---------------- Table: significance -----------------------------------
-    sig = pd.read_csv(RESULTS / "metrics" / "e6_pairwise_significance.csv")
-    sig["family"] = sig["model"].map(FAMILY)
-    sig["contrast"] = sig["model"].map(LABEL) + " vs " + sig["reference"].map(LABEL)
-    t5 = sig[(sig.reference == "sarima") | (sig.model == "sarima")][
-        ["target", "contrast", "median_delta_rmse", "folds_better",
-         "folds_dm_significant_better", "folds_bootstrap_ci_excludes_zero", "n_folds"]]
-    t5 = t5.sort_values(["target", "median_delta_rmse"])
-    sections.append("### Table 5. Paired significance against SARIMA\n\n" + md(t5))
+    # ---------------- Table 5: station-wise and clustered inference ----------
+    dm = pd.read_csv(RESULTS / "metrics" / "e6_stationwise_dm.csv")
+    bo = pd.read_csv(RESULTS / "metrics" / "e6_clustered_bootstrap.csv")
+    key = ["target", "model", "reference", "split"]
+    t5 = dm.merge(bo[key + ["diff", "ci_lo", "ci_hi", "ci_excludes_zero"]], on=key)
+    lab = dict(LABEL) if hasattr(LABEL, "items") else LABEL
+    for c in ("target", "model", "reference", "split"):
+        t5[c] = t5[c].astype(str)
+    order = ["holdout_2016_2025", "wf1_2011_2013", "wf2_2014_2016",
+             "wf3_2017_2019", "wf4_2020_2022", "wf5_2023_2025"]
+    t5["split"] = pd.Categorical(t5["split"], order, ordered=True)
+    t5 = t5.sort_values(["target", "model", "split"])
+    period = {"holdout_2016_2025": "Holdout 2016-25", "wf1_2011_2013": "WF1 2011-13",
+              "wf2_2014_2016": "WF2 2014-16", "wf3_2017_2019": "WF3 2017-19",
+              "wf4_2020_2022": "WF4 2020-22", "wf5_2023_2025": "WF5 2023-25"}
+    t5["period"] = t5["split"].astype(str).map(period)
+    t5["target"] = t5["target"].map({"rh": "RH", "tmean": "Temperature"})
+    t5["contrast"] = t5["model"].map(lab) + " vs " + t5["reference"].map(lab)
+    t5["stations"] = t5["stations_sig_holm"].astype(str) + "/" + t5["n_stations"].astype(str)
+    t5["ci"] = "[" + t5["ci_lo"].map("{:.2f}".format) + ", " + t5["ci_hi"].map("{:.2f}".format) + "]"
+    t5["favours"] = np.where(t5["diff"] < 0, t5["model"].map(lab), t5["reference"].map(lab))
+    t5 = t5[["target", "contrast", "period", "stations", "diff", "ci",
+             "ci_excludes_zero", "favours"]]
+    t5.columns = ["target", "contrast", "period", "stations significant (of 22)",
+                  "pooled RMSE difference", "95% CI", "CI excludes 0",
+                  "pooled difference favours"]
+    note = ("Two questions are answered here. **Stations significant (of 22)** counts the individual "
+            "stations at which the paired Diebold-Mariano test remains significant after Holm "
+            "correction across the 22 station tests. **Pooled RMSE difference** is the difference in "
+            "pooled root mean square error with a 95 % confidence interval from a station-clustered "
+            "moving-block bootstrap (2,000 replicates, 12-month blocks); negative means the "
+            "first-named model has the lower error. An interval excluding zero describes a pooled "
+            "difference and does not imply that the effect is present at every station.")
+    nl = chr(10)
+    sections.append("### Table 5. Station-wise and pooled inference against the comparators"
+                    + nl + nl + md(t5, floatfmt="{:.2f}") + nl + nl + "*" + note + "*")
 
     # ---------------- Table: ablation ---------------------------------------
     abl = pd.read_csv(RESULTS / "metrics" / "e7_ablation.csv")

@@ -1,3 +1,6 @@
 PASS	y_true identical across sources	max spread 3.66e-06
 PASS	all models scored on identical rows	{'rh': 6556, 'tmean': 6556}
+PASS	M1 station-wise rows == 24	n=24
+PASS	M1 bootstrap rows == 24	n=24
+PASS	M1 stations per contrast == 22	22 each
 PASS	Friedman separates models on at least half the splits	12/12 splits
